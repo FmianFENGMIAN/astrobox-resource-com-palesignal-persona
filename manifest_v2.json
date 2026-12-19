@@ -1,0 +1,40 @@
+{
+  "item": {
+    "id": "com.palesignal.persona",
+    "restype": "quick_app",
+    "name": "环间bti",
+    "description": "环间 MBTI 是一款为手表、手环打造的十六型人格小测试，离线可用，测试结果仅保存在本机。\n\n打开后完成 16 道情景选择题，系统从精力方向（外向 / 内向）、信息获取（实感 / 直觉）、决策方式（思考 / 情感）、生活方式（判断 / 感知）四个维度，得出对应的四维人格类型。\n\n应用内包含：\n\n- 16 题快速测试，顶部进度条实时显示答题进度；\n- 十六型人格图册，可随时浏览全部类型与一句话概括；\n- 类型详情解读，含特质标签、优势、适合方向与注意点；\n- 上次结果本地留存，方便随时回看，也可一键重新测试。\n\n适合想在手环上随手测一测、了解人格偏好与性格类型的用户。测试结果仅供娱乐参考，不构成专业心理测评或诊断。",
+    "preview": [
+      "media/十六型性格小测试，腕上随手测.webp",
+      "media/screenShot_1797685166.png",
+      "media/screenShot_1797685198.png",
+      "media/screenShot_1797686917.png",
+      "media/screenShot_1797686938.png"
+    ],
+    "icon": "media/RETOUCH_IMG_20261219_205346.webp",
+    "cover": "media/十六型性格小测试，腕上随手测 (3)_1620x1080.png",
+    "author": [
+      {
+        "name": "xiaolingld123",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "赞助",
+      "url": "https://afdian.com/a/Fmian?utm_source=copylink&utm_medium=link",
+      "icon": "heart-straight"
+    }
+  ],
+  "downloads": {
+    "xmb9": {
+      "version": "1.0.32",
+      "file_name": "downloads/环间MBTI-1.0.32.rpk",
+      "versionCode": 33
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
